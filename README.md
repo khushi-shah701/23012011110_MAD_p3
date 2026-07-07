@@ -1,4 +1,4 @@
-## Practical -3
+## Implicit-Explicit Intent
 AIM: Create an android application which demonstrates implicit & explicit Intent. 
 1. Make call to specific number
 
